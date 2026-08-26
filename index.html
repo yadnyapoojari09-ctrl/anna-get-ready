@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yooo Anna  ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WELCOME -->
+
+    <section class="welcome">
+
+        <div class="card">
+
+            <div class="rakhi">🎀</div>
+
+            <p class="small-text">
+                A little surprise for you...
+            </p>
+
+            <h1>
+                Oyee Pretty Boii Anna! 👀❤️
+            </h1>
+
+            <p class="intro">
+                Distance may keep us apart this Rakhi,
+                but I couldn't let the distance stop me
+                from annoying you. 😁
+            </p>
+
+            <button onclick="openSurprise()">
+                🎁 Open Your Surprise
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE -->
+
+    <section id="surprise" class="hidden">
+
+
+        <!-- GAME 1 -->
+
+        <div id="game1" class="game-box">
+
+            <div class="game-number">
+                ROUND 1 😈
+            </div>
+
+            <h2>
+                Okay Anna... let's see how well you know me 👀
+            </h2>
+
+            <p class="question">
+                Who is cute and sweet? 🎀
+            </p>
+
+            <div class="game-buttons">
+
+                <button onclick="correctAnswer()">
+                    😇 Me — Yadnya
+                </button>
+
+                <button onclick="wrongAnswer()">
+                    🥸 You — Anna
+                </button>
+
+                <button onclick="wrongAnswer()">
+                    😂 Both of us
+                </button>
+
+            </div>
+
+            <p id="gameMessage" class="game-message"></p>
+
+        </div>
+
+
+        <!-- PHOTO 1 -->
+
+        <div id="photo1Section" class="photo-section">
+
+            <h2>
+                🥹 Little Anna, Little Yadnya...
+            </h2>
+
+            <img src="photo1.png" alt="Childhood memory">
+
+            <p class="photo-caption">
+                Proof that you've been annoying me since childhood. 😂❤️
+                But honestly, these are the memories I'd never trade for anything. 🥹
+            </p>
+
+            <button onclick="nextGame2()">
+                Next Challenge 😈 →
+            </button>
+
+        </div>
+
+
+        <!-- GAME 2 -->
+
+        <div id="game2" class="game-box">
+
+            <div class="game-number">
+                ROUND 2 😏
+            </div>
+
+            <h2>
+                Okay okay... one more! 👀
+            </h2>
+
+            <p class="question">
+                Who is the biggest drama king? 👀😂
+            </p>
+
+            <div class="game-buttons">
+
+                <button onclick="wrongAnswer2()">
+                    😇 Me — Yadnya
+                </button>
+
+                <button onclick="correctAnswer2()">
+                    🥸 You — Anna
+                </button>
+
+                <button onclick="wrongAnswer2()">
+                    😎 Nobody
+                </button>
+
+            </div>
+
+            <p id="gameMessage2" class="game-message"></p>
+
+        </div>
+
+
+        <!-- PHOTO 2 -->
+
+        <div id="photo2Section" class="photo-section">
+
+            <h2>
+                ❤️ Growing Up Together...
+            </h2>
+
+            <img src="photo2.jpeg" alt="Growing up together">
+
+            <p class="photo-caption">
+                We grew up, but thankfully the madness stayed the same. 😜❤️
+                Distance may have changed things, but never our bond.
+            </p>
+
+            <button onclick="nextGame3()">
+                One More Question 👀 →
+            </button>
+
+        </div>
+
+
+        <!-- GAME 3 -->
+
+        <div id="game3" class="game-box">
+
+            <div class="game-number">
+                FINAL QUESTION 😈
+            </div>
+
+            <h2>
+                Be honest, Anna! 👀
+            </h2>
+
+            <p class="question">
+                Who is the most funny and annoying person? 😂
+            </p>
+
+            <div class="game-buttons">
+
+                <button onclick="wrongAnswer3()">
+                    😇 Me — Yadnya
+                </button>
+
+                <button onclick="correctAnswer3()">
+                    🥸 You — Anna
+                </button>
+
+            </div>
+
+            <p id="gameMessage3" class="game-message"></p>
+
+        </div>
+
+
+        <!-- PHOTO 3 -->
+
+        <div id="photo3Section" class="photo-section">
+
+            <h2>
+                🚨 Warning: Pretty Anna Spotted! 😂
+            </h2>
+
+            <img src="photo3 (2).jpeg" alt="Funny Anna">
+
+            <p class="photo-caption">
+                Please maintain a safe distance. 🥸😂
+                Side effects may include drama, bakwaas and unlimited irritation.
+                <br>
+                But unfortunately... he's still my beautiful favourite Anna.😘❤️
+            </p>
+
+            <button onclick="nextPhoto4()">
+                Appka or mera fav one 🎀 →
+            </button>
+
+        </div>
+
+
+        <!-- PHOTO 4 -->
+
+        <div id="photo4Section" class="photo-section">
+
+            <h2>
+                🎀 Finally... A Little Rakhi Love
+            </h2>
+
+            <img src="photo4.jpeg" alt="Happy Rakhi">
+
+            <p class="photo-caption">
+                Rakhi physically bandhne ke liye App door ho... 🎀
+                but the bond is always right here. ❤️
+                <br>
+                Missing you a little extra today, Anna. 🥹
+                
+            </p>
+
+            <button onclick="showFinalMessage()">
+                💌 Ek chota sa message aapke liye 😁...
+            </button>
+
+        </div>
+
+
+        <!-- SEPARATE SURPRISE MESSAGE -->
+
+        <div id="finalMessage" class="final-message">
+
+            <div class="big-heart">
+                ❤️
+            </div>
+
+            <h2>
+                Happy Raksha Bandhan, Anna! 🎀❤️
+            </h2>
+
+            <p>
+                No matter how far you are,
+                you'll always have a special place in my heart. 🥹❤️
+            </p>
+
+            <p>
+                You're not just my brother...
+                you're my forever person to annoy. 😁
+            </p>
+
+            <p>
+                I know we're far away this Rakhi,
+                but distance can never change our bond.
+            </p>
+
+            <p>
+                Thank you for always being there,
+                for protecting me, irritating me,
+                and for being my Anna. ❤️
+            </p>
+
+            <button onclick="showClosing()">
+                🌙 One Little Goodbye...
+            </button>
+
+        </div>
+
+
+        <!-- SEPARATE CLOSING -->
+
+        <div id="closingMessage" class="closing-message">
+
+            <div class="closing-heart">
+                💗
+            </div>
+
+            <h2>
+                Okay Anna... that's all for today. 🌙
+            </h2>
+
+            <p>
+                Last 3 years se humne Rakhi saath mein celebrate
+                nahi ki hai... 🥹
+            </p>
+
+            <p>
+                
+                But I really hope next Rakhi hum dono
+                <strong>saath mein celebrate karein.</strong> 🎀❤️
+            </p>
+
+            <p>
+                Properly — no distance,
+                no missing each other,
+                just us celebrating Rakhi together🫶
+                maybe even a little bit of drama😁
+                or lots of gift ... 🎁
+                masti ke saath... ❤️
+                and lost of love and laughter. 🥹
+
+            </p>
+
+            <p>
+                Apna aur Bhabhi ka khayal rakhna, okay? ❤️
+                <br>
+                Stay safe and be happy!
+            </p>
+
+            <p>
+                And haan... mujhe miss karna thoda tho. 😌😂
+            </p>
+            <h3>
+                Love you Anna!❤️ Bahbhi ko bhi lots of love!🥹......🫶🏻
+            </h3>
+            <h3>
+                Bas bas aaj bhot emotional ho gaya... 😌
+                Enjoy karo day bahbhi ke saath 😁 
+                or haa mera gift send karna mat bhoolna...🤭
+
+
+            </h3>
+
+            <h3>
+                Peace off Anna... 👋🥹
+            </h3>
+
+            <p>
+                See you soon! ❤️
+            </p>
+
+            <p class="final-signature">
+                Your cute little annoying sweet sister 😁❤️
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- SONG -->
+
+    <audio id="song" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,548 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #e6d6ff);
+    color: #4a2545;
+    text-align: center;
+    min-height: 100vh;
+}
+
+
+/* WELCOME */
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.92);
+    width: 90%;
+    max-width: 550px;
+    padding: 45px 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(120, 60, 100, 0.2);
+    animation: appear 1.5s ease;
+}
+
+.rakhi {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: float 2s infinite ease-in-out;
+}
+
+.small-text {
+    font-size: 15px;
+    color: #9a5a8f;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #c34b87;
+    margin-bottom: 20px;
+}
+
+.intro {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTON */
+
+button {
+    border: none;
+    padding: 15px 28px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff6fae, #b875ff);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(190, 90, 160, 0.3);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+
+/* SURPRISE */
+
+#surprise {
+    padding: 60px 20px 100px;
+    animation: appear 1s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* GAME */
+
+.game-box {
+    background: rgba(255, 255, 255, 0.94);
+    max-width: 650px;
+    margin: 20px auto 50px;
+    padding: 35px 25px;
+    border-radius: 30px;
+    box-shadow: 0 12px 30px rgba(120, 60, 100, 0.18);
+}
+
+.game-number {
+    color: #c34b87;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.game-box h2 {
+    font-size: 27px;
+    color: #c34b87;
+    margin-bottom: 20px;
+}
+
+.question {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.game-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.game-buttons button {
+    font-size: 15px;
+    padding: 12px 20px;
+}
+
+.game-message {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
+    min-height: 30px;
+}
+
+
+/* PHOTO */
+
+.photo-section {
+    display: none;
+    max-width: 700px;
+    margin: 30px auto 50px;
+    animation: photoAppear 1s ease;
+}
+
+.photo-section h2 {
+    color: #c34b87;
+    margin-bottom: 20px;
+}
+
+.photo-section img {
+    width: 90%;
+    max-width: 450px;
+    border-radius: 20px;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 12px 30px rgba(120, 60, 100, 0.2);
+    animation: photoZoom 1.4s ease;
+}
+
+.photo-caption {
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 20px auto;
+    max-width: 550px;
+    animation: textReveal 1.2s ease;
+}
+
+
+/* SURPRISE MESSAGE */
+
+.final-message {
+    display: none;
+    background: rgba(255, 255, 255, 0.95);
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 45px 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(120, 60, 100, 0.22);
+    animation: finalReveal 1.5s ease;
+}
+
+.final-message h2 {
+    color: #c34b87;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.final-message p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.big-heart {
+    font-size: 70px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.2s infinite;
+}
+
+.final-message button {
+    margin-top: 25px;
+}
+
+
+/* CLOSING */
+
+.closing-message {
+    display: none;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 50px 30px 80px;
+    animation: closingReveal 2s ease;
+}
+
+.closing-heart {
+    font-size: 65px;
+    margin-bottom: 25px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.closing-message h2 {
+    color: #c34b87;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.closing-message p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin: 18px auto;
+    max-width: 600px;
+}
+
+.closing-message h3 {
+    color: #c34b87;
+    font-size: 25px;
+    margin-top: 35px;
+}
+
+.final-signature {
+    color: #c34b87;
+    font-weight: bold;
+    margin-top: 30px !important;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes photoAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes photoZoom {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.75) rotate(-3deg);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.05) rotate(2deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes textReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes finalReveal {
+
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes closingReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .game-box h2 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 35px 20px;
+    }
+
+    .final-message {
+        padding: 35px 20px;
+    }
+
+    .final-message h2 {
+        font-size: 27px;
+    }
+
+    .closing-message {
+        padding: 40px 20px 70px;
+    }
+
+    .closing-message h2 {
+        font-size: 26px;
+    }
+
+    .closing-message p {
+        font-size: 17px;
+    }
+
+    .game-buttons button {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+/* =========================
+   SMOOTH CLOSING ANIMATION
+========================= */
+
+.closing-message {
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    animation: smoothClosing 2.2s ease forwards;
+}
+
+.closing-heart {
+    animation:
+        closingHeart 2s ease-in-out infinite,
+        softGlow 2s ease-in-out infinite;
+}
+
+.closing-message h2 {
+    opacity: 0;
+    animation: closingText 1.5s ease forwards;
+    animation-delay: 0.5s;
+}
+
+.closing-message p {
+    opacity: 0;
+    animation: closingText 1.5s ease forwards;
+}
+
+.closing-message p:nth-of-type(1) {
+    animation-delay: 1s;
+}
+
+.closing-message p:nth-of-type(2) {
+    animation-delay: 1.4s;
+}
+
+.closing-message p:nth-of-type(3) {
+    animation-delay: 1.8s;
+}
+
+.closing-message p:nth-of-type(4) {
+    animation-delay: 2.2s;
+}
+
+.closing-message p:nth-of-type(5) {
+    animation-delay: 2.6s;
+}
+
+.closing-message h3 {
+    opacity: 0;
+    animation: closingText 1.5s ease forwards;
+    animation-delay: 3.1s;
+}
+
+.closing-message .final-signature {
+    opacity: 0;
+    animation: signatureReveal 2s ease forwards;
+    animation-delay: 3.8s;
+}
+
+
+/* Smooth entrance */
+
+@keyframes smoothClosing {
+
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.94);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.01);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Heart floating effect */
+
+@keyframes closingHeart {
+
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-12px) scale(1.15);
+    }
+}
+
+
+/* Soft heart glow */
+
+@keyframes softGlow {
+
+    0%, 100% {
+        filter: drop-shadow(0 0 0px rgba(255, 100, 160, 0));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 12px rgba(255, 100, 160, 0.45));
+    }
+}
+
+
+/* Text appearing slowly */
+
+@keyframes closingText {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Final signature */
+
+@keyframes signatureReveal {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
